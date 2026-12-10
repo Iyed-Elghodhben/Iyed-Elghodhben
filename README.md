@@ -21,7 +21,8 @@
 
 ## Highlights
 
-- **Iberis**: modules for accounting (opening balances, bills of exchange, VAT), HR, and a Microsoft Teams/Outlook integration
+- **Iberis**: full-stack development on a multi-tenant B2B SaaS platform (finance, HR and e-invoicing)
+- **Kastelo Femme**: built an e-commerce website
 - **Topomer**: built the backend for a mobile app (Express.js MVP + real-time chat API with Socket.IO)
 - **HR attendance app**: Vue + Ionic + Capacitor Android app for employee check-in
 
