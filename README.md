@@ -21,9 +21,9 @@
 
 ## Highlights
 
-- **Iberis**: full-stack development on a multi-tenant B2B SaaS platform (finance, HR and e-invoicing)
+- **[Iberis](https://www.iberis.io)**: full-stack development on a multi-tenant B2B SaaS platform (finance, HR and e-invoicing)
 - **Kastelo Femme**: built an e-commerce website
-- **Topomer**: built the backend for a mobile app (Express.js MVP + real-time chat API with Socket.IO)
+- **[Topomer](https://topomer.com)**: built the backend for a mobile app (Express.js MVP + real-time chat API with Socket.IO)
 - **HR attendance app**: Vue + Ionic + Capacitor Android app for employee check-in
 
 ## Get in touch
